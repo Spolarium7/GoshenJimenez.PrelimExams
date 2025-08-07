@@ -45,3 +45,6 @@ switch (Console.ReadLine())
 // Wait for the user to respond before closing.
 Console.Write("Press any key to close the Calculator console app...");
 Console.ReadKey();
+
+// PROBLEM 2
+Console.Write("I AM INEVITABLE");
